@@ -1,0 +1,40 @@
+<Application x:Class="Scratched.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="InkBrush" Color="#EAF7FF"/>
+        <SolidColorBrush x:Key="MutedBrush" Color="#91A1AA"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="#46D9FF"/>
+        <SolidColorBrush x:Key="PanelBrush" Color="#D911171C"/>
+
+        <Style TargetType="Button">
+            <Setter Property="MinHeight" Value="36"/>
+            <Setter Property="Padding" Value="14,8"/>
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="Foreground" Value="#F4FBFF"/>
+            <Setter Property="Background" Value="#26323A"/>
+            <Setter Property="BorderBrush" Value="#3B4B55"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Foreground" Value="#F4FBFF"/>
+            <Setter Property="Background" Value="#141B20"/>
+            <Setter Property="BorderBrush" Value="#344651"/>
+            <Setter Property="CaretBrush" Value="#46D9FF"/>
+            <Setter Property="Padding" Value="8"/>
+            <Setter Property="Margin" Value="0,4,0,10"/>
+        </Style>
+
+        <Style TargetType="PasswordBox">
+            <Setter Property="Foreground" Value="#F4FBFF"/>
+            <Setter Property="Background" Value="#141B20"/>
+            <Setter Property="BorderBrush" Value="#344651"/>
+            <Setter Property="CaretBrush" Value="#46D9FF"/>
+            <Setter Property="Padding" Value="8"/>
+            <Setter Property="Margin" Value="0,4,0,10"/>
+        </Style>
+    </Application.Resources>
+</Application>
+

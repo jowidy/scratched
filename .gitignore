@@ -1,0 +1,15 @@
+bin/
+obj/
+release/
+dist/
+node_modules/
+qa-artifacts/
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+*.db
+*.db-shm
+*.db-wal
+appsettings.local.json
