@@ -1,5 +1,7 @@
 # Scratched
 
+> **Archived:** Scratched was a separate Windows inbox-agent experiment and is no longer the Zero for Windows implementation path. It is preserved for historical reference only. Do not build new Zero features here, do not reuse this product direction, and do not treat its branding, labels, prompts, landing page, or architecture as canonical.
+
 Scratched is an original Windows-native inbox agent. It keeps Gmail focused on mail that still needs you, and every live archive operation leaves a dated recovery label before the Inbox label is removed.
 
 This repo is clean-room code. It does not import Zero code, prompts, assets, CSS, or copy.
